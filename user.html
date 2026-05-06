@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile - Tafweltak</title>
+    <link rel="stylesheet" href="stype.css">
+</head>
+<body class="profile-page">
+    <div class="form-container">
+        <h2>User Information</h2>
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Full Name" required>
+                <input type="number" placeholder="National ID" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" placeholder="License Number" required>
+                <input type="text" placeholder="Car Model (e.g. 2024)" required>
+            </div>
+
+            <div class="radio-group">
+                <label>Gender:</label>
+                <div class="options">
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="engineer" name="gender" value="engineer">
+                    <label for="engineer">engineer</label>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <label>Car Specs:</label>
+                <div class="options">
+                    <input type="checkbox" id="abs" name="feature" value="ABS">
+                    <label for="abs">ABS System</label>
+
+                    <input type="checkbox" id="turbo" name="feature" value="Turbo">
+                    <label for="turbo">Turbo Engine</label>
+
+                    <input type="checkbox" id="auto" name="feature" value="Auto">
+                    <label for="auto">Automatic</label>
+                </div>
+            </div>
+
+            <button type="submit" class="save-btn">Save Data</button>
+        </form>
+    </div>
+</body>
+</html>

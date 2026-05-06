@@ -1,0 +1,86 @@
+/* Profile Page Background */
+.profile-page {
+    background: linear-gradient(to bottom, #007bff 100%, #ffffff 0%);
+    background-image: url(images/IMG-20260425-WA0072.jpg);
+    background-repeat: no-repeat;
+    width: 100%;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 100%;
+    max-width: 600px;
+    color: white;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* Radio & Checkbox Styling */
+.radio-group, .checkbox-group {
+    margin-bottom: 25px;
+}
+
+.radio-group label, .checkbox-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.options {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+.options input {
+    cursor: pointer;
+}
+
+.save-btn {
+    width: 100%;
+    background: #ee626b;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.save-btn:hover {
+    background: #223554;
+    transform: scale(1.02);
+}

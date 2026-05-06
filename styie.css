@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #233f54 550px, #ffffff 550px);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 25px 8%;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #233f54;
+    padding: 12px 35px;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+}
+
+.logo { 
+    width: 110px; 
+}
+
+nav a {
+    color: rgb(248, 247, 247);
+    background: rgba(255,255,255,0.3);
+    text-decoration: none;
+    margin: 10px 10px;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 35px;
+}
+.nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+
+.login-btn {
+    background: rgba(108, 212, 178, 0.932);
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: rgb(28, 121, 90) ;
+    backdrop-filter: blur(5px) ;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 8%;
+    gap: 40px;
+}
+
+.content { 
+    flex: 1.2;
+    color: white; 
+    justify-content: flex-start;
+}
+
+.welcome-tag {
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.content h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    text-transform: capitalize;
+}
+.content-p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top:  20px;
+    color: rgba(250, 246, 246, 0.9);
+}
+.search-container {
+    display: flex;
+    background: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 35px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-top: 40px;
+}
+
+
+.search-container input {
+    flex: 1;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 35px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-container button {
+    background: #40ad77;
+    color: white;
+    border: none;
+    padding: 0 35px;
+    border-radius: 35px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 13px;
+}
+.search-btn {
+    transition: all 0.3s ease;
+}
+
+.search-container button:hover {
+    background-color: #1f8375e7; 
+    letter-spacing: 1px;
+    box-shadow: 0 5px 10px rgba(166, 168, 166, 0.932); 
+    transform: scale(1.0005); 
+}
+.image-box {
+    flex: 0.8;
+    display: flex;
+    justify-content: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 40px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
